@@ -861,6 +861,82 @@
 
         }
 
+
+        /* =====================================================
+           AVALIAÇÕES DOS CLIENTES
+        ====================================================== */
+
+        .avaliacoes {
+            background: var(--cinza);
+        }
+
+        .avaliacoes-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .avaliacao {
+            background: var(--branco);
+            padding: 28px;
+            border: 1px solid var(--borda);
+            border-radius: 14px;
+            transition: .3s;
+        }
+
+        .avaliacao:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,.08);
+        }
+
+        .avaliacao-topo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .avatar {
+            width: 48px;
+            height: 48px;
+            flex: 0 0 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #e9fff1;
+            color: var(--verde-escuro);
+            font-weight: 900;
+            font-size: 18px;
+        }
+
+        .avaliacao-topo h3 {
+            font-size: 17px;
+            margin: 0;
+        }
+
+        .avaliacao-topo span {
+            color: var(--cinza2);
+            font-size: 13px;
+        }
+
+        .estrelas {
+            color: var(--amarelo);
+            font-size: 20px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .avaliacao p {
+            color: #555;
+            margin: 0;
+        }
+
+        .avaliacoes-cta {
+            text-align: center;
+            margin-top: 30px;
+        }
+
     </style>
 
 </head>
@@ -1342,141 +1418,93 @@
 
 
 <!-- =====================================================
-     DEPOIMENTOS
+     AVALIAÇÕES DOS CLIENTES
 ====================================================== -->
 
-<!-- ========================================
-     AVALIAÇÕES DOS CLIENTES
-======================================== -->
+<section id="avaliacoes" class="avaliacoes">
 
-<section class="avaliacoes" id="avaliacoes">
+    <div class="container">
 
-    <h2>O que nossos clientes dizem</h2>
-
-    <p class="subtitulo">
-        A satisfação dos nossos clientes é o que nos motiva a continuar oferecendo
-        um serviço de qualidade em Presidente Prudente e região.
-    </p>
-
-    <div class="avaliacoes-container">
-
-        <!-- Avaliação 1 -->
-        <div class="avaliacao">
-
-            <div class="avaliacao-topo">
-                <div class="avatar">B</div>
-
-                <div>
-                    <h3>Barbara Da angela</h3>
-                    <span>Cliente CN Montagens</span>
-                </div>
-            </div>
-
-            <div class="estrelas">
-                ★★★★★
-            </div>
-
+        <div class="section-title">
+            <small>Avaliações</small>
+            <h2>O que nossos clientes dizem</h2>
             <p>
-                "Ótimo montador, educado, não deixa nenhuma sujeira e ágil."
+                Confira algumas avaliações reais de clientes da CN Montagens no Google.
             </p>
+        </div>
 
-            <div class="avaliacao-fonte">
-                ⭐ Avaliação no Google
-            </div>
+        <div class="avaliacoes-grid">
+
+            <article class="avaliacao">
+                <div class="avaliacao-topo">
+                    <div class="avatar">B</div>
+                    <div>
+                        <h3>Barbara Da angela</h3>
+                        <span>Avaliação no Google</span>
+                    </div>
+                </div>
+                <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+                <p>
+                    “Ótimo montador, educado, não deixa nenhuma sujeira e ágil.”
+                </p>
+            </article>
+
+            <article class="avaliacao">
+                <div class="avaliacao-topo">
+                    <div class="avatar">B</div>
+                    <div>
+                        <h3>Bárbara Benites</h3>
+                        <span>Avaliação no Google</span>
+                    </div>
+                </div>
+                <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+                <p>
+                    “Ótimo profissional, cuidadoso, prestativo, rápido e com preço justo.”
+                </p>
+            </article>
+
+            <article class="avaliacao">
+                <div class="avaliacao-topo">
+                    <div class="avatar">F</div>
+                    <div>
+                        <h3>Fabio Amaral</h3>
+                        <span>Avaliação no Google</span>
+                    </div>
+                </div>
+                <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+                <p>
+                    “Serviço muito bem feito, fiquei satisfeito, indico para quem precisar.”
+                </p>
+            </article>
+
+            <article class="avaliacao">
+                <div class="avaliacao-topo">
+                    <div class="avatar">J</div>
+                    <div>
+                        <h3>Jussara Boin Mori de Oliveira</h3>
+                        <span>Avaliação no Google</span>
+                    </div>
+                </div>
+                <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+                <p>
+                    “Cláudio é educado e prestou um excelente serviço, montou um armário
+                    de cozinha. Foi muito rápido na montagem também. Recomendo.”
+                </p>
+            </article>
 
         </div>
 
-
-        <!-- Avaliação 2 -->
-        <div class="avaliacao">
-
-            <div class="avaliacao-topo">
-                <div class="avatar">B</div>
-
-                <div>
-                    <h3>Bárbara Benites</h3>
-                    <span>Cliente CN Montagens</span>
-                </div>
-            </div>
-
-            <div class="estrelas">
-                ★★★★★
-            </div>
-
-            <p>
-                "Ótimo profissional, cuidadoso, prestativo, rápido e com preço justo."
-            </p>
-
-            <div class="avaliacao-fonte">
-                ⭐ Avaliação no Google
-            </div>
-
-        </div>
-
-
-        <!-- Avaliação 3 -->
-        <div class="avaliacao">
-
-            <div class="avaliacao-topo">
-                <div class="avatar">F</div>
-
-                <div>
-                    <h3>Fabio Amaral</h3>
-                    <span>Cliente CN Montagens</span>
-                </div>
-            </div>
-
-            <div class="estrelas">
-                ★★★★★
-            </div>
-
-            <p>
-                "Serviço muito bem feito, fiquei satisfeito, indico para quem precisar."
-            </p>
-
-            <div class="avaliacao-fonte">
-                ⭐ Avaliação no Google
-            </div>
-
-        </div>
-
-
-        <!-- Avaliação 4 -->
-        <div class="avaliacao">
-
-            <div class="avaliacao-topo">
-                <div class="avatar">J</div>
-
-                <div>
-                    <h3>Jussara Boin Mori de Oliveira</h3>
-                    <span>Cliente CN Montagens</span>
-                </div>
-            </div>
-
-            <div class="estrelas">
-                ★★★★★
-            </div>
-
-            <p>
-                "Cláudio é educado e prestou um excelente serviço, montou um armário
-                de cozinha. Foi muito rápido na montagem também. Recomendo."
-            </p>
-
-            <div class="avaliacao-fonte">
-                ⭐ Avaliação no Google
-            </div>
-
+        <div class="avaliacoes-cta">
+            <a
+                href="https://www.google.com/search?q=CN+Montagens+Presidente+Prudente"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark">
+                ⭐ Ver avaliações no Google
+            </a>
         </div>
 
     </div>
-
-    <a
-        href="https://www.google.com/search?q=CN+Montagens+Presidente+Prudente"
-        target="_blank"
-        class="btn-avaliacoes"
-    >
-        ⭐ Ver avaliações no Google
-    </a>
 
 </section>
 
